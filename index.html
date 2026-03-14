@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>El Camino Roof Systems Co., Inc. - San Jose, CA</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: Arial, sans-serif; background: #fff; color: #222; font-size: 16px; line-height: 1.6; }
+a { text-decoration: none; color: inherit; }
+.container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+
+header { background: #1b3a6b; color: #fff; padding: 16px 20px; }
+.header-inner { max-width: 1100px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
+.header-inner .brand { font-size: 1.2rem; font-weight: 700; letter-spacing: 0.3px; }
+.header-inner .phone-link { background: #e8f0fe; color: #1b3a6b; padding: 8px 18px; border-radius: 4px; font-weight: 700; font-size: 1rem; white-space: nowrap; }
+
+.hero { position: relative; background: #1b3a6b; color: #fff; text-align: center; }
+.hero-img { width: 100%; max-height: 480px; object-fit: cover; display: block; opacity: 0.35; }
+.hero-content { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 90%; max-width: 700px; }
+.hero-content h1 { font-size: 2rem; font-weight: 700; margin-bottom: 14px; line-height: 1.25; text-shadow: 0 2px 8px rgba(0,0,0,0.5); }
+.hero-content p { font-size: 1.05rem; margin-bottom: 28px; color: #dce8ff; text-shadow: 0 1px 4px rgba(0,0,0,0.4); }
+.btn-primary { display: inline-block; background: #e63946; color: #fff; padding: 15px 40px; font-size: 1.1rem; font-weight: 700; border-radius: 4px; }
+
+.services { padding: 52px 20px; background: #f4f7fc; }
+.services h2 { text-align: center; font-size: 1.6rem; color: #1b3a6b; margin-bottom: 36px; }
+.services-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; max-width: 900px; margin: 0 auto; }
+.service-card { background: #fff; border: 1px solid #d0daea; border-radius: 6px; padding: 28px 24px; border-top: 4px solid #1b3a6b; }
+.service-card h3 { font-size: 1.1rem; color: #1b3a6b; margin-bottom: 10px; }
+.service-card p { font-size: 0.93rem; color: #555; }
+
+.why { padding: 52px 20px; background: #fff; }
+.why h2 { text-align: center; font-size: 1.6rem; color: #1b3a6b; margin-bottom: 32px; }
+.why-list { list-style: none; max-width: 680px; margin: 0 auto; }
+.why-list li { padding: 14px 0; border-bottom: 1px solid #e4eaf3; font-size: 1rem; color: #333; display: flex; align-items: flex-start; gap: 12px; }
+.why-list li:last-child { border-bottom: none; }
+.why-list li::before { content: "✔"; color: #1b3a6b; font-weight: 700; font-size: 1.05rem; flex-shrink: 0; margin-top: 2px; }
+
+.service-area { padding: 40px 20px; background: #1b3a6b; color: #fff; text-align: center; }
+.service-area h2 { font-size: 1.4rem; margin-bottom: 12px; }
+.service-area p { font-size: 1rem; color: #c8d9f5; max-width: 600px; margin: 0 auto; }
+
+.secondary-img-section { background: #e8f0fe; }
+.secondary-img-section img { width: 100%; max-height: 400px; object-fit: cover; display: block; }
+
+.contact { padding: 52px 20px; background: #f4f7fc; text-align: center; }
+.contact h2 { font-size: 1.6rem; color: #1b3a6b; margin-bottom: 24px; }
+.contact-box { background: #fff; border: 1px solid #d0daea; border-radius: 6px; padding: 36px 28px; max-width: 480px; margin: 0 auto; }
+.contact-box .biz-name { font-size: 1.15rem; font-weight: 700; color: #1b3a6b; margin-bottom: 12px; }
+.contact-box .phone-big { display: inline-block; background: #e63946; color: #fff; padding: 14px 36px; font-size: 1.15rem; font-weight: 700; border-radius: 4px; margin: 14px 0; }
+.contact-box .location { font-size: 0.97rem; color: #666; margin-top: 8px; }
+
+footer { background: #1b3a6b; color: #c8d9f5; text-align: center; padding: 28px 20px; font-size: 0.9rem; line-height: 2; }
+footer a { color: #fff; font-weight: 700; }
+
+@media (max-width: 600px) {
+  .services-grid { grid-template-columns: 1fr; }
+  .hero-content h1 { font-size: 1.35rem; }
+  .hero-content p { font-size: 0.93rem; }
+  .header-inner .brand { font-size: 1rem; }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <div class="brand">El Camino Roof Systems Co., Inc.</div>
+    <a class="phone-link" href="tel:14082927644">(408) 292-7644</a>
+  </div>
+</header>
+
+<section class="hero">
+  <img src="https://images.unsplash.com/photo-1581094288338-2314dddb7ece?w=1600&q=80" alt="HVAC services in San Jose, CA" class="hero-img">
+  <div class="hero-content">
+    <h1>Trusted HVAC Services in San Jose, CA</h1>
+    <p>Dependable heating and cooling solutions for homes and businesses across San Jose and surrounding areas.</p>
+    <a class="btn-primary" href="tel:14082927644">Call Now: (408) 292-7644</a>
+  </div>
+</section>
+
+<section class="services">
+  <div class="container">
+    <h2>Our Services</h2>
+    <div class="services-grid">
+      <div class="service-card">
+        <h3>Air Conditioning Installation</h3>
+        <p>Professional AC installation for new builds and system upgrades. We help you choose the right unit for your space and budget.</p>
+      </div>
+      <div class="service-card">
+        <h3>AC Repair</h3>
+        <p>Fast and reliable air conditioning repair to restore comfort to your home or business. We diagnose and fix the problem right.</p>
+      </div>
+      <div class="service-card">
+        <h3>Heating System Services</h3>
+        <p>Installation, repair, and replacement of furnaces, heat pumps, and other heating systems to keep you warm all winter.</p>
+      </div>
+      <div class="service-card">
+        <h3>HVAC Maintenance</h3>
+        <p>Routine tune-ups and preventive maintenance to extend the life of your system and keep it running efficiently year-round.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="why">
+  <div class="container">
+    <h2>Why Choose Us</h2>
+    <ul class="why-list">
+      <li>Reliable and professional service on every job, large or small</li>
+      <li>Clear communication and transparent pricing with no hidden fees</li>
+      <li>Local service focused on customer satisfaction in San Jose and beyond</li>
+    </ul>
+  </div>
+</section>
+
+<section class="service-area">
+  <div class="container">
+    <h2>Service Area</h2>
+    <p>Proudly serving San Jose, CA and surrounding areas including Santa Clara, Sunnyvale, Milpitas, and the greater Bay Area region.</p>
+  </div>
+</section>
+
+<div class="secondary-img-section">
+  <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1200&q=80" alt="HVAC technician at work">
+</div>
+
+<section class="contact">
+  <div class="container">
+    <h2>Contact Us</h2>
+    <div class="contact-box">
+      <div class="biz-name">El Camino Roof Systems Co., Inc.</div>
+      <a class="phone-big" href="tel:14082927644">(408) 292-7644</a>
+      <div class="location">San Jose, CA</div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <p>El Camino Roof Systems Co., Inc.</p>
+    <p>San Jose, CA</p>
+    <p><a href="tel:14082927644">(408) 292-7644</a></p>
+  </div>
+</footer>
+
+</body>
+</html>
